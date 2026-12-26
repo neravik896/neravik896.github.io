@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Монтаж і чистка кондиціонерів у Полтаві | PRO Клімат Полтава</title>
+  <meta name="description" content="Встановлення кондиціонерів від 7 000 грн, чистка та дезінфекція від 2 000 грн. Майстер Олександр Юрійович. Полтава й область. Щодня 08:00 – 20:00. +380 66 498 23 36.">
+  <meta name="theme-color" content="#040d1a">
+  <meta property="og:title" content="PRO Клімат Полтава — монтаж і чистка кондиціонерів">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PRO Клімат Полтава">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:description" content="Послуги Олександра Юрійовича в Полтаві й області. Дізнайтеся ціни на монтаж, чистку та обслуговування кондиціонерів і розрахуйте вартість робіт.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HVACBusiness",
+    "name": "PRO Клімат Полтава",
+    "telephone": "+380664982336",
+    "areaServed": ["м. Полтава", "Полтавська область"],
+    "openingHours": "Mo-Su 08:00-20:00",
+    "employee": {"@type": "Person", "name": "Олександр Юрійович"}
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect fill='%2305101f' width='48' height='48' rx='11'/%3E%3Cpath fill='none' stroke='%233fc7ff' stroke-width='4' stroke-linecap='round' d='M24 7V41M9 15L39 33M9 33L39 15M18 10L24 15L30 10M18 38L24 33L30 38'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Unbounded:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="js/scene3d.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="#a1eeff"/><stop offset="1" stop-color="#059dfb"/>
+      </linearGradient>
+      <path id="blade" d="M22.5 21C16.1 16.4 17.1 6.2 26 2a22 22 0 0 1 10 3.6C27.5 6.6 22.9 12 22.5 21Z"/>
+      <symbol id="mark" viewBox="0 0 48 48"><g stroke="none" fill="url(#ice)">
+        <use href="#blade"/><use href="#blade" transform="rotate(60 24 24)"/><use href="#blade" transform="rotate(120 24 24)"/>
+        <use href="#blade" transform="rotate(180 24 24)"/><use href="#blade" transform="rotate(240 24 24)"/><use href="#blade" transform="rotate(300 24 24)"/>
+      </g></symbol>
+      <symbol id="phone" viewBox="0 0 24 24"><path d="M7.2 3H4.7a2 2 0 0 0-2 2.2c.9 8.3 7.6 15 16 16a2 2 0 0 0 2.2-2v-2.7a2 2 0 0 0-1.5-1.9l-3.3-.9a1.7 1.7 0 0 0-1.7.5L13 15.6a14.8 14.8 0 0 1-5-5L9.5 9a1.8 1.8 0 0 0 .5-1.7l-.9-3A2 2 0 0 0 7.2 3Z"/></symbol>
+      <symbol id="tg" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M21.85 3.6 18.6 20.1q-.4 1.8-2 1l-5.8-4.3q-1.5-1.1.05-2.43l6.3-6.05c.45-.47.05-.8-.44-.47l-9 5.77q-.82.58-1.94.25L2.1 12.7q-2.1-.7.16-1.73L20 3.05q2.05-.87 1.85.55Z"/></symbol>
+      <symbol id="vb" viewBox="0 0 24 24"><path d="M8.5 18.8 5.6 22v-4C3 17.1 2.5 14 2.5 10.4 2.5 4.3 5.3 2 12 2s9.5 2.4 9.5 8.4c0 6.5-2.5 8.4-9.5 8.4Z"/><path d="M12 5.3a5.6 5.6 0 0 1 5.6 5.6M12 7.9a3 3 0 0 1 3 3" stroke-width="1.4"/><path fill="currentColor" stroke="none" d="M7.3 6.6c.6-.5 1-.4 1.4.1l1.4 1.9c.3.5.3.9-.1 1.2l-.7.6c.6 1.2 1.4 2 2.9 2.6l.6-.7q.5-.8 1.3-.3l2 1.3c.6.4.6 1-.2 1.9-.9 1-1.8 1-3.4.3a12 12 0 0 1-6.2-6.6c-.4-1.1.1-1.7 1-2.3Z"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5.4-7.5 12-7.5 12S4.5 15.4 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+      <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+      <symbol id="snow" viewBox="0 0 24 24"><path d="M12 1v22M8.7 3.5 12 6.6l3.3-3.1M8.7 20.5l3.3-3.1 3.3 3.1M2.5 6.5l19 11M3 10.6l4.3-1.2-1-4.4m14.7 8.4-4.3 1.2 1 4.4m3.8-12.5-19 11M21 10.6l-4.3-1.2 1-4.4M3 13.4l4.3 1.2-1 4.4"/></symbol>
+      <symbol id="fire" viewBox="0 0 24 24"><path d="M13 2c.8 6.4-4 6-4 11-1.8-1.4-2.3-3-2.3-4.5C.4 16 6 22 12 22c8 0 11.7-10.1 1-20Z"/><path d="M10 21c-2.2-3.3 2.6-4.1 2.8-7.3 2.2 1.9 3.1 5 1.7 7.3"/></symbol>
+      <symbol id="ac" viewBox="0 0 24 24"><rect x="1.5" y="3" width="21" height="11.5" rx="2.5"/><path d="M4 14v-3.4h16V14M17 7h1.8M7 17.5c0 2-1 3-2.5 3m7.5-3V22m5-4.5c0 2 1 3 2.5 3"/></symbol>
+      <symbol id="clean" viewBox="0 0 24 24"><path d="M10 2c0 6.5-2 9-8 9 6 0 8 3 8 10 0-7 2.5-10 8-10-5.5 0-8-2.5-8-9Zm9.5 0v5m-2.5-2.5h5M19 16v6m-3-3h6"/></symbol>
+      <symbol id="tool" viewBox="0 0 24 24"><path d="M21 5.7a6 6 0 0 1-7.2 7.5L6.5 21a2.7 2.7 0 0 1-3.7-3.8l7.6-7.3A6 6 0 0 1 18 2.5l-4 4L17 10Z"/></symbol>
+      <symbol id="drop" viewBox="0 0 24 24"><path d="M12 2C9 6 4.9 10.8 4.9 14.7a7.1 7.1 0 0 0 14.2 0C19.1 10.8 15 6 12 2Z"/><path d="M8.6 15a3.6 3.6 0 0 0 3.4 3.6"/></symbol>
+      <symbol id="move" viewBox="0 0 24 24"><path d="M2 8h19l-5-5m6 13H3l5 5"/></symbol>
+      <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3.5 5v6c0 6 5 9 8.5 11 3.5-2 8.5-5 8.5-11V5ZM8 12l3 3 5-6"/></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.5"/><path d="M3.5 21a8.5 7 0 0 1 17 0"/></symbol>
+    </defs>
+  </svg>
+  <a href="#content" class="skip">До основного вмісту</a>
+  <div class="stage" aria-hidden="true">
+    <div class="aura"></div>
+    <canvas id="wind"></canvas>
+    <div class="backup"></div>
+    <canvas id="bg-canvas"></canvas>
+  </div>
+  <header id="header">
+    <div class="wrap bar">
+      <a class="logo" href="#home" aria-label="PRO Клімат Полтава — на початок"><svg><use href="#mark"/></svg>PRO КЛІМАТ</a>
+      <nav id="menu" aria-label="Головне меню">
+        <a href="#services">Послуги</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#steps">Етапи</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <a class="button topcall" href="tel:+380664982336" aria-label="Зателефонувати за номером +380 66 498 23 36">
+        <svg><use href="#phone"/></svg><span>+380 66 498 23 36</span>
+      </a>
+      <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Відкрити меню"><i></i><i></i></button>
+    </div>
+  </header>
+  <main id="content">
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="location"><svg><use href="#pin"/></svg>Полтава та область</div>
+        <h1>Ідеальний<br>клімат<br><em>у Полтаві</em></h1>
+        <div class="mobile-object" aria-hidden="true"></div>
+        <p>Монтаж, чистка та обслуговування кондиціонерів.<br>Ваш майстер — <strong>Олександр Юрійович</strong></p>
+        <div class="actions">
+          <a class="button primary" href="tel:+380664982336"><svg><use href="#phone"/></svg>Зателефонувати</a>
+          <a class="button" data-tg href="https://t.me/IT" target="_blank" rel="noopener noreferrer"><svg><use href="#tg"/></svg>Telegram</a>
+          <a class="button" href="viber://chat?number=%2B380664982336" aria-label="Viber +380 66 498 23 36"><svg><use href="#vb"/></svg>Viber</a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <a class="scroll-cue" href="#about"><span><svg><use href="#down"/></svg></span>Гортайте вниз</a>
+        <div class="switch" role="group" aria-label="Режим кондиціонера">
+          <button data-mode="cool" aria-pressed="true"><svg><use href="#snow"/></svg>Охолодження</button>
+          <button data-mode="warm" aria-pressed="false"><svg><use href="#fire"/></svg>Обігрів</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap chapter split">
+      <div class="object-space" aria-hidden="true"></div>
+      <div class="about-copy">
+        <p class="kicker">Про майстра</p>
+        <h2>Олександр<br>Юрійович</h2>
+        <p class="intro">Встановлюю й обслуговую кондиціонери в Полтаві та області. Допоможу вибрати місце для блоків, поясню кошторис і покажу, як доглядати за системою.</p>
+        <dl class="numbers">
+          <div><dt><span data-count="7">7</span>+</dt><dd>років досвіду</dd></div>
+          <div><dt><span data-count="500">500</span>+</dt><dd>встановлених систем</dd></div>
+          <div><dt><span data-count="12">12</span> <small>міс.</small></dt><dd>гарантії на монтаж</dd></div>
+          <div><dt><span data-count="0">0</span></dt><dd>пилу після монтажу</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap chapter" id="services">
+      <div class="service-heading">
+        <p class="kicker">Послуги</p>
+        <h2>Послуги та<br>прозорі <em>ціни</em></h2>
+      </div>
+      <div class="service-grid">
+        <article class="service glass">
+          <svg><use href="#ac"/></svg><h3>Монтаж кондиціонера</h3>
+          <p>Встановлення обох блоків, підключення та перевірка роботи.</p>
+          <div class="order"><strong>від 7 000 грн</strong><a href="#contacts">Замовити <svg><use href="#diagonal"/></svg></a></div>
+        </article>
+        <article class="service glass">
+          <svg><use href="#clean"/></svg><h3>Чистка та дезінфекція</h3>
+          <p>Миття фільтрів, очищення теплообмінника, турбіни та дренажу.</p>
+          <div class="order"><strong>від 2 000 грн</strong><a href="#contacts">Замовити <svg><use href="#diagonal"/></svg></a></div>
+        </article>
+        <article class="service glass">
+          <svg><use href="#tool"/></svg><h3>Діагностика та дрібний ремонт</h3>
+          <p>Пошук причини шуму, протікання чи слабкого охолодження.</p>
+          <div class="order"><strong>договірна</strong><a href="#contacts">Замовити <svg><use href="#diagonal"/></svg></a></div>
+        </article>
+        <article class="service glass">
+          <svg><use href="#drop"/></svg><h3>Заправка фреоном</h3>
+          <p>Перевірка герметичності системи й поповнення холодоагенту за потреби.</p>
+          <div class="order"><strong>договірна</strong><a href="#contacts">Замовити <svg><use href="#diagonal"/></svg></a></div>
+        </article>
+        <article class="service glass">
+          <svg><use href="#move"/></svg><h3>Демонтаж / перенесення спліт-системи</h3>
+          <p>Акуратне зняття блоків для ремонту приміщення або переїзду.</p>
+          <div class="order"><strong>договірна</strong><a href="#contacts">Замовити <svg><use href="#diagonal"/></svg></a></div>
+        </article>
+        <article class="service glass">
+          <svg><use href="#shield"/></svg><h3>Сезонна профілактика</h3>
+          <p>Перевірка дренажу, контактів і робочих режимів перед сезоном.</p>
+          <div class="order"><strong>договірна</strong><a href="#contacts">Замовити <svg><use href="#diagonal"/></svg></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap chapter split" id="climate">
+      <div class="climate-copy">
+        <p class="kicker">Режим роботи</p>
+        <h2>Оберіть свій<br><em>клімат</em></h2>
+        <div class="reading" aria-live="polite"><span id="degrees">18°С</span><p id="mode-text">Прохолодне повітря для спекотного дня.</p></div>
+        <div class="switch" role="group" aria-label="Режим роботи">
+          <button data-mode="cool" aria-pressed="true"><svg><use href="#snow"/></svg>Охолодження</button>
+          <button data-mode="warm" aria-pressed="false"><svg><use href="#fire"/></svg>Обігрів</button>
+        </div>
+      </div>
+      <div class="object-space" aria-hidden="true"></div>
+    </section>
+
+    <section class="wrap chapter" id="calculator">
+      <p class="kicker">Калькулятор</p>
+      <h2>Скільки це <em>коштує?</em></h2>
+      <div class="estimate glass">
+        <form id="choices">
+          <fieldset><legend>Оберіть послугу</legend>
+            <div class="options">
+              <label><input type="radio" name="service" value="install" checked><span>Монтаж</span></label>
+              <label><input type="radio" name="service" value="clean"><span>Чистка</span></label>
+              <label><input type="radio" name="service" value="check"><span>Діагностика + заправка</span></label>
+            </div>
+          </fieldset>
+          <fieldset><legend>Потужність кондиціонера <small>тис. БТО/год</small></legend>
+            <div class="options power">
+              <label><input type="radio" name="power" value="0" checked><span>07 / 09</span></label>
+              <label><input type="radio" name="power" value="1"><span>12</span></label>
+              <label><input type="radio" name="power" value="2"><span>18 / 24</span></label>
+            </div>
+          </fieldset>
+          <div id="run">
+            <label for="length">Довжина траси <output id="meters" for="length">3 м</output></label>
+            <input id="length" type="range" min="1" max="10" step="1" value="3">
+            <div class="bounds"><span>1 м</span><span>10 м</span></div>
+          </div>
+        </form>
+        <div class="result">
+          <span>Орієнтовна вартість</span>
+          <output id="price" aria-live="polite">7 000 грн</output>
+          <p id="formula"></p>
+          <p id="estimate-note">Це приклад розрахунку. Уточніть ціну в майстра до початку робіт.</p>
+          <a class="button primary" data-tg id="quote" href="https://t.me/IT" target="_blank" rel="noopener noreferrer"><svg><use href="#tg"/></svg>Зафіксувати ціну в Telegram</a>
+          <a class="text-link" href="tel:+380664982336"><svg><use href="#phone"/></svg>Зателефонувати</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="cleaning" class="wrap chapter split">
+      <div>
+        <p class="kicker">До / Після</p>
+        <h2>Чистка<br>кондиціонера</h2>
+        <p class="intro">Пил на фільтрах заважає повітрю проходити крізь блок. На вологих деталях накопичується бруд, і після ввімкнення може з’явитися запах.</p>
+        <p class="intro">Раз на рік перед сезоном варто очистити фільтри, теплообмінник, турбіну й дренаж.</p>
+        <a class="text-link" href="tel:+380664982336">Замовити чистку <svg><use href="#diagonal"/></svg></a>
+      </div>
+      <figure>
+        <div class="compare">
+          <div class="after"></div><div class="before"></div>
+          <span class="tag">До</span><span class="tag">Після</span>
+          <div class="handle"><svg><use href="#move"/></svg></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Частка зображення до чистки">
+        </div>
+        <figcaption>Посуньте повзунок, щоб порівняти стан фільтра. Ілюстрація.</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap chapter split" id="steps">
+      <div>
+        <p class="kicker">Етапи роботи</p>
+        <h2>Як це<br><em>працює</em></h2>
+      </div>
+      <ol class="timeline">
+        <li><h3>Дзвінок або повідомлення</h3><p>Розкажіть, що потрібно зробити. Якщо зручно, надішліть фото кондиціонера або місця монтажу.</p></li>
+        <li><h3>Узгодження ціни й часу</h3><p>Обговорюємо обсяг робіт, матеріали та підбираємо зручний час для виїзду.</p></li>
+        <li><h3>Монтаж або обслуговування</h3><p>Захищаю підлогу й меблі, виконую узгоджені роботи та прибираю робоче місце.</p></li>
+        <li><h3>Перевірка разом із вами</h3><p>Перевіряємо потік повітря та відведення конденсату. Показую, як керувати режимами й мити фільтри.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap chapter" id="reviews">
+      <div class="review-head">
+        <div><p class="kicker">Приклади відгуків</p><h2>Відгуки клієнтів<br>з <em>Полтави</em></h2></div>
+        <div class="arrows">
+          <button aria-label="Попередній відгук" aria-controls="quotes"><svg><use href="#down"/></svg></button>
+          <button aria-label="Наступний відгук" aria-controls="quotes"><svg><use href="#down"/></svg></button>
+        </div>
+      </div>
+      <div class="quotes" id="quotes" tabindex="0" aria-label="Приклади відгуків" role="region">
+        <figure class="glass"><div class="stars"><span aria-hidden="true">★★★★★</span> 5.0</div><blockquote>«Думала, що кондиціонер уже треба міняти. Олександр почистив турбіну, і тепер у спальні знову тихо та прохолодно».</blockquote><figcaption>Ірина <span>Алмазний</span></figcaption></figure>
+        <figure class="glass"><div class="stars"><span aria-hidden="true">★★★★★</span> 5.0</div><blockquote>«Щойно закінчили ремонт і дуже переживали за шпалери. Майстер усе накрив, під час свердління збирав пил. Залишилося тільки розставити меблі».</blockquote><figcaption>Андрій <span>Сади-2</span></figcaption></figure>
+        <figure class="glass"><div class="stars"><span aria-hidden="true">★★★★★</span> 5.0</div><blockquote>«Домовились на суботу зранку. Майстер приїхав вчасно, промив дренаж, і з блока більше не капає на підвіконня».</blockquote><figcaption>Марина <span>Левада</span></figcaption></figure>
+        <figure class="glass"><div class="stars"><span aria-hidden="true">★★★★★</span> 5.0</div><blockquote>«Наступного дня після переїзду вже користувалися своїм кондиціонером у новій квартирі. Вартість перенесення обговорили ще по телефону».</blockquote><figcaption>Сергій <span>Поділ</span></figcaption></figure>
+        <figure class="glass"><div class="stars"><span aria-hidden="true">★★★★★</span> 5.0</div><blockquote>«Планувала блок над диваном. Олександр підказав інше місце, щоб не дуло прямо на нас. Тепер у вітальні комфортно навіть у спеку».</blockquote><figcaption>Олена <span>Браїлки</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="wrap chapter split" id="faq">
+      <div><p class="kicker">FAQ</p><h2>Часті<br><em>запитання</em></h2></div>
+      <div class="questions">
+        <details name="faq"><summary>Скільки часу займає монтаж?</summary><p>Для стандартного монтажу зазвичай варто запланувати кілька годин. Тривалість залежить від матеріалу стін, довжини траси та доступу до фасаду.</p></details>
+        <details name="faq"><summary>Чи залишиться пил після робіт?</summary><p>Перед початком захищаю прилеглі поверхні, під час свердління збираю пил, а після монтажу прибираю сміття.</p></details>
+        <details name="faq"><summary>Як часто потрібно чистити кондиціонер?</summary><p>Плануйте професійне обслуговування щонайменше раз на рік. Якщо в приміщенні багато пилу або є домашні тварини, перевіряйте фільтри частіше. Дотримуйтеся інструкції виробника.</p></details>
+        <details name="faq"><summary>Чи виїжджаєте за межі Полтави?</summary><p>Так, працюю в Полтаві та Полтавській області. Назвіть населений пункт під час звернення, щоб узгодити час і вартість виїзду.</p></details>
+        <details name="faq"><summary>Яка гарантія на монтаж?</summary><p>Гарантія на монтажні роботи діє 12 місяців. Умови гарантії на сам кондиціонер визначає виробник.</p></details>
+        <details name="faq"><summary>Що входить у стандартний монтаж?</summary><p>Встановлення внутрішнього та зовнішнього блоків, прокладання траси й дренажу, вакуумування, підключення та перевірка системи. Довжину траси, матеріали й додаткові роботи погоджуємо перед монтажем.</p></details>
+      </div>
+    </section>
+
+    <section id="contacts" class="wrap chapter">
+      <p class="kicker">Контакти</p>
+      <h2>Потрібен монтаж<br>або <em>чистка?</em></h2>
+      <div class="actions">
+        <a class="button primary" href="tel:+380664982336"><svg><use href="#phone"/></svg>+380 66 498 23 36</a>
+        <a class="button" data-tg href="https://t.me/IT" target="_blank" rel="noopener noreferrer"><svg><use href="#tg"/></svg>Telegram</a>
+        <a class="button" href="viber://chat?number=%2B380664982336" aria-label="Viber +380 66 498 23 36"><svg><use href="#vb"/></svg>Viber</a>
+      </div>
+      <div class="contact-facts">
+        <p><svg><use href="#person"/></svg>Олександр Юрійович</p>
+        <p><svg><use href="#pin"/></svg>м. Полтава та Полтавська область</p>
+        <p><svg><use href="#clock"/></svg>Щодня без вихідних, 08:00 – 20:00</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="logo" href="#home"><svg><use href="#mark"/></svg>PRO КЛІМАТ</a>
+    <small>© 2026 PRO Клімат Полтава</small>
+    <a href="#home" class="to-top" aria-label="На початок"><svg><use href="#down"/></svg></a>
+  </footer>
+  <a class="floating" href="tel:+380664982336" aria-label="Зателефонувати" title="Зателефонувати"><svg><use href="#phone"/></svg></a>
+</body>
+</html>
